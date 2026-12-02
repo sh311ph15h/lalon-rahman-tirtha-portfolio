@@ -25,6 +25,8 @@ import masterProgrammingDemo from './assets/projects/master-programming-demo.mp4
 import smashquoteDemo from './assets/projects/smashquote-demo.mp4'
 import aussiecars from './assets/projects/aussiecars.jpg'
 import aussiecarsPromo from './assets/projects/aussiecars-promo.mp4'
+import jobPortal from './assets/projects/job-portal.jpg'
+import jobPortalPromo from './assets/projects/job-portal-promo.mp4'
 
 export const profile = {
   name: 'Lalon Rahman Tirtha',
@@ -231,6 +233,17 @@ export const projects = [
     tech: ['Python', 'FastAPI', 'Astropy', 'NumPy', 'SciPy', 'JavaScript', 'Canvas', 'Vercel'],
     live: 'https://skyshift-weld.vercel.app',
     code: 'https://github.com/sh311ph15h/skyshift',
+  },
+  {
+    title: 'Job Portal',
+    year: '2026',
+    featured: true,
+    image: jobPortal,
+    video: jobPortalPromo,
+    summary:
+      "My own job-search automation. Every twelve hours it pulls new cyber security roles from LinkedIn, Seek and Indeed through Apify, removes duplicates and drops anything that isn't a real security role. Each ad is screened sentence by sentence, so jobs that need citizenship, an active clearance or five-plus years are skipped with the reason saved, and the rest are ranked. Every remaining job gets a tailored resume and cover letter built from templates and one file of verified facts, so nothing is invented and gaps are named honestly. One click renders either as a PDF with headless Chrome, and every application is tracked from New to Interview. It sits behind a login with its database in Sydney, so it stays private.",
+    tech: ['Next.js 16', 'React', 'PostgreSQL', 'Neon', 'Apify', 'Puppeteer', 'Vercel'],
+    privateLabel: 'Private · personal tool',
   },
   {
     title: 'Aussie Cars',
